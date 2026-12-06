@@ -92,8 +92,8 @@ value; see Section S-III of the supplementary material.
 @article{abasi2026sensing,
   author  = {A. K. Abasi and N. Khasawneh and N. Ababneh and M. Guizani},
   title   = {Sensing or Probing? {Pareto}-Optimal Configuration for Millimeter-Wave Beam Management},
-  journal = {submitted to IEEE Trans. Veh. Technol.},
-  year    = {2026}}
+  journal = { },
+  year    = {2027}}
 ```
 Please also cite the DeepSense 6G data set (A. Alkhateeb et al., IEEE Commun. Mag., vol. 61, no. 9, pp. 122-128, 2023).
 
