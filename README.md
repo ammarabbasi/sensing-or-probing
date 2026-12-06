@@ -3,8 +3,7 @@
 Code and results of the paper
 
 > A. K. Abasi, N. Khasawneh, N. Ababneh, and M. Guizani, "Sensing or Probing? Pareto-Optimal Configuration for
-> Millimeter-Wave Beam Management," submitted to *IEEE Transactions on Vehicular Technology*, 2026.
-
+> Millimeter-Wave Beam Management".
 The framework selects, for each site, which sensors the base station uses (GPS report, LiDAR, camera, radar), at which
 rate and resolution, and how the beam is probed (number of probes *K*, sweep interval *N*, tracking or sensor-guided
 placement). An any-configuration predictor is trained once per site, NSGA-II searches the configuration space against
