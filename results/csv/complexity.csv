@@ -1,0 +1,7 @@
+component,params,mflops,cpu_ms
+encoder_gps,8704,0.017024,0.10062
+encoder_lidar,116720,19.6275,0.271944
+encoder_camera,22672,0.14336,0.0219725
+encoder_radar,69232,16.6461,0.440543
+head,242016,0.4736,
+total,459344,,

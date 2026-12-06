@@ -1,0 +1,6 @@
+key,cite,level,site,sensors,protocol,top1,top3,top5,dba,top1_range,top5_range
+tcom2026,"Demirhan & Alkhateeb, IEEE TCOM 74, 2026, DOI 10.1109/TCOMM.2026.3655783",V,9,radar,"random frame split, current beam, single frame",45.7,79.6,93.25,,,
+challenge2022,"Charan et al., arXiv 2209.07519",V,"train 32-34, test 50% 32-34 + 50% unseen 31",GPS (baseline),"5-sample sequence, beam at the 5th sample",26.7,53.4,,0.651,,
+beamguard_s31,"Orimogunje et al., IEEE OJ 2026, arXiv 2608.25433",V,31 (held out; trained on 32+33),camera+LiDAR+radar+GPS+power,"future beam, horizon 0.5 s, history 0.8 s, segment split, 5 seeds",,,,,1.8;4.5,6.7;17.2
+beamguard_s34,"Orimogunje et al., IEEE OJ 2026, arXiv 2608.25433",V,34 (held out; trained on 32+33),camera+LiDAR+radar+GPS+power,"future beam, horizon 0.5 s, history 0.8 s, segment split, 5 seeds",,,,,0.7;5.9,3.4;21.7
+occlusion2026,arXiv 2603.25799,A,31,multimodal transformer,not stated in the abstract (verify),50.92,86.5,,,,

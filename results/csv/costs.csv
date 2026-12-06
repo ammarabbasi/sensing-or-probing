@@ -1,0 +1,13 @@
+name,value,unit,verified,source
+P_lidar,6.5,W,True,"Livox Mid-360 specs: 6.5 W (average), 10 Hz frame rate"
+P_camera,2,W,True,"Stereolabs ZED 2i: USB 5 V / 380 mA = 1.9 W, 1080p at 30 fps"
+P_radar,2.5,W,True,"TI AWR2243 datasheet Table 7-4: 1.82 W (3TX/4RX, 50% duty) + 0.7 W capture interface (estimate)"
+E_gps,0.018972,J/frame/user,True,u-blox ZED-F9P: 68 mA at 3.0 V (continuous) = 0.204 W; uplink report neglected
+E_beam,8.92e-06,J/beam,False,1 W conducted Tx power x one OFDM symbol at 120 kHz SCS (3GPP TS 38.211: 8.92 us)
+T_sym_ms,0.00892,ms,True,"3GPP TS 38.211, numerology mu=3 (120 kHz)"
+e_op,1e-11,J/FLOP,False,conservative edge-GPU value at batch size one; Jetson AGX Orin peak: 43 dense FP16 TFLOPS at up to 60 W = 1.4 pJ/FLOP
+tau_acq_lidar,100,ms,False,Livox Mid-360 10 Hz frame
+tau_acq_camera,33,ms,False,30 fps camera
+tau_acq_radar,10,ms,False,"FMCW frame (~250 chirps), TI mmWave studio configs"
+tau_acq_gps,100,ms,False,10 Hz GNSS fix + uplink report
+link_Mbps,1000,Mbit/s,False,Gigabit Ethernet sensor link

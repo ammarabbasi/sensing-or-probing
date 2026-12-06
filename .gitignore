@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+data/
+checkpoints/
+logs/
+paper_outputs/
+results/*/
+!results/csv/
+*.pt
+*.npy
+*.ipynb_checkpoints
+kaggle.json
+.env
